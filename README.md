@@ -38,7 +38,7 @@
    ```bash
   git clone https://github.com/Rrom-Ka/RestaurantFinder.git
 
-2. **Перейдите в папку:**
+3. **Перейдите в папку:**
    ```bash
   cd RestaurantFinder
 
