@@ -35,17 +35,16 @@
 ## 📦 Установка и запуск
 
 1. **Клонируйте репозиторий:**
-
-  ```bash
+   ```bash
   git clone https://github.com/Rrom-Ka/RestaurantFinder.git
 
 2. **Перейдите в папку:**
-  ```bash
+   ```bash
   cd RestaurantFinder
 
-3. **Установка зависимостей:**
-  ```bash
-  npm install
+3. **Установите зависимости**
+   ```bash
+   npm i
 
 4. **Запуск проекта в режиме разработки**
    ```bash
