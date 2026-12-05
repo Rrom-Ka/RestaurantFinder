@@ -32,17 +32,25 @@
 
 ---
 
-### 💻 Инструкция по развертыванию
+## 📦 Установка и запуск
 
-```bash
-# Клонирование репозитория
-git clone https://github.com/Rrom-Ka/RestaurantFinder.git
+1. **Клонируйте репозиторий:**
 
-# Переход в папку
-cd RestaurantFinder
+  ```bash
+  git clone https://github.com/Rrom-Ka/RestaurantFinder.git
 
-# Установка зависимостей
-npm install
+2. **Перейдите в папку:**
+  ```bash
+  cd RestaurantFinder
 
-# Запуск в режиме разработки
-npm run dev
+3. **Установка зависимостей:**
+  ```bash
+  npm install
+
+4. **Запуск проекта в режиме разработки**
+   ```bash
+   npm run dev
+   
+5. **Финальная сборка**
+   ```bash
+   npm run build
