@@ -40,7 +40,7 @@
 
 3. **Перейдите в папку:**
    ```bash
-  cd RestaurantFinder
+   cd RestaurantFinder
 
 3. **Установите зависимости**
    ```bash
